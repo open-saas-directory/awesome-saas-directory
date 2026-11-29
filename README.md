@@ -46,7 +46,7 @@ Projects organized by category.
 
 **🤖 AI & Automation**
 
-- [💬 AI Chat Assistants](#ai-chat-assistants) (6)
+- [💬 AI Chat Assistants](#ai-chat-assistants) (7)
 - [🧠 AI Agents & App Builders](#ai-agents-app-builders) (3)
 - [⚙️ Workflow Automation](#workflow-automation) (1)
 
@@ -183,6 +183,15 @@ Chat with language models, run local AI assistants, and ask questions about your
 <strong><a href="https://github.com/danny-avila/LibreChat">LibreChat</a></strong><br>
 <sub>An open-source AI chat platform that integrates multiple AI models, offering enhanced features and customization beyond traditional chatbots.<br>
 💡 <b>Open-source alternative to ChatGPT Plus & Claude Pro</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/295106271?v=4" width="48" height="48" alt="Off Grid AI Desktop logo"><br>
+<img src="https://img.shields.io/github/stars/off-grid-ai/OGAD?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/off-grid-ai/OGAD">Off Grid AI Desktop</a></strong><br>
+<sub>A private desktop AI assistant for macOS, Windows and Linux that runs models locally, with document search, image generation, MCP tools and an OpenAI-compatible API. AGPL-3.0 core; optional paid Pro tier.<br>
+💡 <b>Open-source alternative to ChatGPT Plus</b></sub>
 </td>
 </tr>
 </table>
