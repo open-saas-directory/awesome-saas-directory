@@ -113,7 +113,7 @@ Projects organized by category.
 **🏠 Personal & Home**
 
 - [📁 File Storage & Sharing](#file-storage-sharing) (1)
-- [💰 Personal Finance & Budgeting](#personal-finance-budgeting) (2)
+- [💰 Personal Finance & Budgeting](#personal-finance-budgeting) (3)
 - [🖼️ Photo & Video Libraries](#photo-video-libraries) (1)
 - [🎬 Media Players](#media-players) (1)
 - [💡 Home Automation](#home-automation) (1)
@@ -1605,6 +1605,15 @@ Track spending, manage accounts, and plan a personal budget.
 <strong><a href="https://github.com/firefly-iii/firefly-iii">Firefly III</a></strong><br>
 <sub>Firefly III is an open-source personal finance manager built on a double-entry ledger, and a self-hosted alternative to Mint.<br>
 💡 <b>Open-source alternative to YNAB (You Need A Budget)</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/96609857?v=4" width="48" height="48" alt="form1040es-2210-quarterly-tax-cli logo"><br>
+<img src="https://img.shields.io/github/stars/hanzili/form1040es-2210-quarterly-tax-cli?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/hanzili/form1040es-2210-quarterly-tax-cli">form1040es-2210-quarterly-tax-cli</a></strong><br>
+<sub>Zero-dependency, 100% offline Node.js CLI for 2026 IRS Form 1040-ES quarterly tax safe harbors, Form 2210 Schedule AI annualized income, December W-2/IRA catch-up modeling, P.L. 119-21 SALT cap phase-downs, and 50-state checks.<br>
+💡 <b>Open-source alternative to TurboTax & QuickBooks Self-Employed quarterly tax calculators</b></sub>
 </td>
 </tr>
 </table>
