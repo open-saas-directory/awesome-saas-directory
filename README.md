@@ -101,7 +101,7 @@ Projects organized by category.
 **💼 Business & Commerce**
 
 - [🎧 Customer Support](#customer-support) (1)
-- [📇 Customer Relationship Management (CRM)](#customer-relationship-management-crm) (3)
+- [📇 Customer Relationship Management (CRM)](#customer-relationship-management-crm) (4)
 - [🛒 E-Commerce](#e-commerce) (3)
 - [🏢 Enterprise Resource Planning (ERP)](#enterprise-resource-planning-erp) (2)
 - [👥 HR & Payroll](#hr-payroll) (1)
@@ -1389,6 +1389,15 @@ Organize contacts, customer relationships, and sales workflows.
 <strong><a href="https://github.com/loootai/looot-crm">looot CRM</a></strong><br>
 <sub>An open-source CRM for small sales teams with companies, people, a pipeline board and an Intent tab per account built from public hiring, funding and news signals. Runs on Next.js and Supabase (MIT); enrichment and signals are paid per call through looot.<br>
 💡 <b>Open-source CRM with buying-intent signals</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/339086789?v=4" width="48" height="48" alt="ScopeForge logo"><br>
+<img src="https://img.shields.io/github/stars/VaelNTN/scopeforge?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/VaelNTN/scopeforge">ScopeForge</a></strong><br>
+<sub>A zero-signup, local-first Scope of Work, quote, contract, and invoice studio for freelancers and small agencies across 150 pre-priced templates, 24 browser tools, and 152 currencies. Built with Astro (MIT); free forever online with an optional $24 one-time offline desktop bundle.<br>
+💡 <b>Open-source alternative to HoneyBook, Bonsai & PandaDoc</b></sub>
 </td>
 </tr>
 </table>
