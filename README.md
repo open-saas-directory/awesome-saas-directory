@@ -1054,6 +1054,24 @@ Write and organize notes or streamline everyday desktop tasks.
 
 <table>
 <tr>
+<td width="64" align="center"><img src="https://actnow.dev/apple-touch-icon.png" width="48" height="48" alt="VoxtMini logo"><br>
+<img src="https://img.shields.io/github/stars/hehehai/VoxtMini?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/hehehai/VoxtMini">VoxtMini</a></strong> (<a href="https://actnow.dev/voxtmini">Website</a>)<br>
+<sub>Free and open-source (Apache-2.0) native macOS app for local-first voice dictation, translation, and rewrite in any app on Apple Silicon.<br>
+💡 <b>Open-source alternative to Wispr Flow / Superwhisper</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://actnow.dev/apple-touch-icon.png" width="48" height="48" alt="AudioSmith logo"><br>
+<img src="https://img.shields.io/github/stars/hehehai/AudioSmith?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/hehehai/AudioSmith">AudioSmith</a></strong> (<a href="https://actnow.dev/audiosmith">Website</a>)<br>
+<sub>Free and open-source (AGPL-3.0) local-first macOS studio for text-to-speech, voice design/cloning, audiobooks, video dubbing, and transcription.<br>
+💡 <b>Open-source alternative to ElevenLabs</b></sub>
+</td>
+</tr>
+<tr>
 <td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/19707815?v=4" width="48" height="48" alt="Zettlr logo"><br>
 <img src="https://img.shields.io/github/stars/Zettlr/Zettlr?style=flat-square&label=%E2%AD%90" alt="stars"></td>
 <td>
