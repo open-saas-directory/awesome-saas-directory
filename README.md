@@ -46,7 +46,7 @@ Projects organized by category.
 
 **🤖 AI & Automation**
 
-- [💬 AI Chat Assistants](#ai-chat-assistants) (6)
+- [💬 AI Chat Assistants](#ai-chat-assistants) (7)
 - [🧠 AI Agents & App Builders](#ai-agents-app-builders) (3)
 - [⚙️ Workflow Automation](#workflow-automation) (1)
 
@@ -182,6 +182,15 @@ Chat with language models, run local AI assistants, and ask questions about your
 <td>
 <strong><a href="https://github.com/danny-avila/LibreChat">LibreChat</a></strong><br>
 <sub>An open-source AI chat platform that integrates multiple AI models, offering enhanced features and customization beyond traditional chatbots.<br>
+💡 <b>Open-source alternative to ChatGPT Plus & Claude Pro</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/32987678?v=4" width="48" height="48" alt="next-vibe logo"><br>
+<img src="https://img.shields.io/github/stars/techfreaque/next-vibe?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/techfreaque/next-vibe">next-vibe</a></strong><br>
+<sub>Open source (MIT + GPL-3.0 for the framework core) TypeScript AI chat platform and framework powering <a href="https://unbottled.ai">unbottled.ai</a>, with mainstream, open and uncensored models where you choose your own filtering level.<br>
 💡 <b>Open-source alternative to ChatGPT Plus & Claude Pro</b></sub>
 </td>
 </tr>
