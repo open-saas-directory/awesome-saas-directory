@@ -84,7 +84,7 @@ Projects organized by category.
 - [📹 Team Chat & Video Conferencing](#team-chat-video-conferencing) (4)
 - [📋 Project Management](#project-management) (3)
 - [📚 Knowledge Bases & Documentation](#knowledge-bases-documentation) (3)
-- [🗒️ Notes & Personal Productivity](#notes-personal-productivity) (3)
+- [🗒️ Notes & Personal Productivity](#notes-personal-productivity) (4)
 - [⏱️ Time Tracking](#time-tracking) (2)
 - [📅 Appointment Scheduling](#appointment-scheduling) (1)
 - [🎨 Design & Whiteboards](#design-whiteboards) (2)
@@ -1078,6 +1078,15 @@ Write and organize notes or streamline everyday desktop tasks.
 <strong><a href="https://github.com/koruworks/mono">Koru</a></strong><br>
 <sub>Koru is a local-first desktop workspace for notes, documents, and files, written in Rust for Windows and macOS, with free device-to-device sync.<br>
 💡 <b>Open-source alternative to Evernote, Notion & OneNote</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/37948383?v=4" width="48" height="48" alt="Knovum logo"><br>
+<img src="https://img.shields.io/github/stars/madebyzan/knovum?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/madebyzan/knovum">Knovum</a></strong><br>
+<sub>Knovum is a local-first AI knowledge workspace for Windows and macOS that gathers notes, web pages, PDFs, images and recordings onto one canvas, runs transcription and OCR on the device, and cites the paragraph or timestamp each answer came from.<br>
+💡 <b>Open-source alternative to Notion, Obsidian & Heptabase</b></sub>
 </td>
 </tr>
 </table>
