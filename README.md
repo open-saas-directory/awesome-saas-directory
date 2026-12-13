@@ -47,7 +47,7 @@ Projects organized by category.
 **🤖 AI & Automation**
 
 - [💬 AI Chat Assistants](#ai-chat-assistants) (6)
-- [🧠 AI Agents & App Builders](#ai-agents-app-builders) (3)
+- [🧠 AI Agents & App Builders](#ai-agents-app-builders) (4)
 - [⚙️ Workflow Automation](#workflow-automation) (1)
 
 **📈 Analytics & Monitoring**
@@ -220,6 +220,15 @@ Build AI applications, agents, and multi-step LLM workflows.
 <strong><a href="https://github.com/orbi-build/orbi">Orbi</a></strong><br>
 <sub>Orbi is a self-hostable coding agent for GitHub: label an Issue ai-ready and it implements the change, opens a PR, gets an independent AI review, and merges after review and CI pass.<br>
 💡 <b>Open-source alternative to Devin & GitHub Copilot coding agent</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/268156098?v=4" width="48" height="48" alt="TulipFarm logo"><br>
+<img src="https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/TulipFarm/tulipfarm">TulipFarm</a></strong><br>
+<sub>TulipFarm is a self-hostable workspace where AI agents run business operations from shared data tables, files and durable workflows, proposing changes that people approve before they apply (AGPL-3.0).<br>
+💡 <b>Open-source alternative to Airtable & Zapier</b></sub>
 </td>
 </tr>
 </table>
