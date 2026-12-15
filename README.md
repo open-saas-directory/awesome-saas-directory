@@ -97,6 +97,7 @@ Projects organized by category.
 - [📝 Forms & Surveys](#forms-surveys) (2)
 - [📱 Social Media Management](#social-media-management) (1)
 - [🔗 URL Shorteners](#url-shorteners) (1)
+- [🔳 QR Codes](#qr-codes) (1)
 
 **💼 Business & Commerce**
 
@@ -1328,6 +1329,24 @@ Create branded short links and track link performance.
 <strong><a href="https://github.com/dubinc/dub">Dub</a></strong><br>
 <sub>An open-source link management platform that helps marketing teams create, track, and optimize branded short links with advanced features and analytics.<br>
 💡 <b>Open-source alternative to Bitly & Rebrandly</b></sub>
+</td>
+</tr>
+</table>
+
+<a name="qr-codes"></a>
+
+### 🔳 QR Codes
+
+Create static and dynamic QR codes and track their scans.
+
+<table>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/271053660?v=4" width="48" height="48" alt="QRdx logo"><br>
+<img src="https://img.shields.io/github/stars/qrdxinc/qrdx?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/qrdxinc/qrdx">QRdx</a></strong><br>
+<sub>A QR code platform with dynamic codes, hosted pages and scan analytics, plus a REST API, an image API and a CLI. Runs with Docker Compose, or Node.js and your own Postgres.<br>
+💡 <b>Open-source QR codes with scan analytics</b></sub>
 </td>
 </tr>
 </table>
