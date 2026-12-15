@@ -113,6 +113,7 @@ For split categories, the project-placement table below determines the destinati
 | Content & Marketing | Forms & Surveys | `forms-surveys` | Typebot, Formbricks |
 | Content & Marketing | Social Media Management | `social-media-management` | Postiz |
 | Content & Marketing | URL Shorteners | `url-shorteners` | Dub |
+| Content & Marketing | QR Codes | `qr-codes` | QRdx |
 | Business & Commerce | Customer Support | `customer-support` | Chatwoot |
 | Business & Commerce | Customer Relationship Management (CRM) | `customer-relationship-management-crm` | Twenty |
 | Business & Commerce | E-Commerce | `e-commerce` | Medusa, Saleor |
