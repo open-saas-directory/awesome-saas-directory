@@ -478,6 +478,15 @@ Design, document, and test APIs.
 💡 <b>Open-source alternative to Postman & SwaggerHub</b></sub>
 </td>
 </tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/259196357?v=4" width="48" height="48" alt="9RouterX logo"><br>
+<img src="https://img.shields.io/github/stars/yanstd888/9routerx?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/yanstd888/9routerx">9RouterX</a></strong><br>
+<sub>Single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard, OpenAI/Anthropic-compatible endpoints, and 416 provider entries.<br>
+💡 <b>Open-source self-hosted alternative to OpenRouter &amp; Portkey</b></sub>
+</td>
+</tr>
 </table>
 
 <a name="backend-as-a-service"></a>
