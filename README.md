@@ -132,6 +132,15 @@ Chat with language models, run local AI assistants, and ask questions about your
 
 <table>
 <tr>
+<td width="64" align="center"><img src="https://alook.ai/icon-512.png" width="48" height="48" alt="Alook logo"><br>
+<img src="https://img.shields.io/github/stars/alookai/alook?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/alookai/alook">Alook</a></strong><br>
+<sub>Open-source (Apache-2.0) multiplayer team and community chat platform where humans and local AI coding agents (Claude Code, Codex, OpenCode) collaborate in shared channels with zero per-seat fees.<br>
+💡 <b>Open-source alternative to Slack & Discord for human-AI teams</b></sub>
+</td>
+</tr>
+<tr>
 <td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/158137808?v=4" width="48" height="48" alt="Open WebUI logo"><br>
 <img src="https://img.shields.io/github/stars/open-webui/open-webui?style=flat-square&label=%E2%AD%90" alt="stars"></td>
 <td>
