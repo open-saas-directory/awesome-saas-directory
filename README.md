@@ -436,6 +436,15 @@ Track uptime, infrastructure health, application errors, and performance.
 💡 <b>Open-source alternative to UptimeRobot, Better Uptime, Pingdom</b></sub>
 </td>
 </tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/81671172?v=4" width="48" height="48" alt="CompetePulse logo"><br>
+<img src="https://img.shields.io/github/stars/hpower2/competepulse-saas?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/hpower2/competepulse-saas">CompetePulse</a></strong><br>
+<sub>A self-hosted competitor pricing and changelog monitor with SSRF-safe scheduling, structural diffs, severity classification, and Slack/Discord/Telegram webhook alerts.<br>
+💡 <b>Open-source alternative to Visualping & Klue</b></sub>
+</td>
+</tr>
 </table>
 
 ---
