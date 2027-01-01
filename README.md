@@ -95,7 +95,7 @@ Projects organized by category.
 - [🗣️ Community Forums](#community-forums) (1)
 - [📧 Email Marketing & Automation](#email-marketing-automation) (2)
 - [📝 Forms & Surveys](#forms-surveys) (2)
-- [📱 Social Media Management](#social-media-management) (1)
+- [📱 Social Media Management](#social-media-management) (2)
 - [🔗 URL Shorteners](#url-shorteners) (1)
 
 **💼 Business & Commerce**
@@ -1316,6 +1316,15 @@ Schedule posts and manage publishing across social networks.
 <td>
 <strong><a href="https://github.com/gitroomhq/postiz-app">Postiz</a></strong><br>
 <sub>An AI-powered social media scheduling platform that helps businesses manage posts, build audiences, and optimize content across multiple social media platforms.<br>
+💡 <b>Open-source alternative to Buffer & Hootsuite</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/18325418?v=4" width="48" height="48" alt="PostPilot logo"><br>
+<img src="https://img.shields.io/github/stars/muyanaicode/postpilot?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/muyanaicode/postpilot">PostPilot</a></strong><br>
+<sub>An Apache-2.0 agent-first multi-platform social publishing browser extension and 24/7 drip scheduler covering 18 platforms with 55 MCP tools, CLI, A2A, and Skill interfaces.<br>
 💡 <b>Open-source alternative to Buffer & Hootsuite</b></sub>
 </td>
 </tr>
