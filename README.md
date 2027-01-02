@@ -105,7 +105,7 @@ Projects organized by category.
 - [🛒 E-Commerce](#e-commerce) (3)
 - [🏢 Enterprise Resource Planning (ERP)](#enterprise-resource-planning-erp) (2)
 - [👥 HR & Payroll](#hr-payroll) (1)
-- [💳 Billing & Subscriptions](#billing-subscriptions) (1)
+- [💳 Billing & Subscriptions](#billing-subscriptions) (2)
 - [✍️ E-Signatures](#e-signatures) (1)
 - [🗂️ Document Management](#document-management) (1)
 - [📦 Product Information Management (PIM)](#product-information-management-pim) (1)
@@ -1504,6 +1504,15 @@ Meter usage and manage subscription billing.
 <strong><a href="https://github.com/getlago/lago">Lago</a></strong><br>
 <sub>Lago is an open-source metering and billing platform, and a self-hosted alternative to Stripe Billing and Chargebee.<br>
 💡 <b>Open-source alternative to Stripe Billing & Chargebee</b></sub>
+</td>
+</tr>
+<tr>
+<td width="64" align="center"><img src="https://avatars.githubusercontent.com/u/343968020?v=4" width="48" height="48" alt="zerorail-lite logo"><br>
+<img src="https://img.shields.io/github/stars/gavin1995hitchen-eng/zerorail-lite?style=flat-square&label=%E2%AD%90" alt="stars"></td>
+<td>
+<strong><a href="https://github.com/gavin1995hitchen-eng/zerorail-lite">zerorail-lite</a></strong><br>
+<sub>Zero-dependency MIT licensing, webhook verification, ES256 offline leases, D1 schema, and Lemon Squeezy CSV-to-SQL migration helpers for Cloudflare Workers + D1.<br>
+💡 <b>Open-source alternative to Keygen.sh & Lemon Squeezy licensing</b></sub>
 </td>
 </tr>
 </table>
